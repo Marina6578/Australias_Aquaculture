@@ -13,7 +13,10 @@ Affiliations: 1 School of Environment and Science, Australian Rivers Institute, 
 2 Ministry of Management and Innovation in Public Services (MGI), Brazilian Federal Government, Brasilia, Brazil.
 
 
-Corresponding author: Marina Christofidis m.christofidis@griffith.edu.au marina.christofidis@gmail.com
+Corresponding author: Marina Christofidis marina.christofidis@griffithuni.edu.au marina.christofidis@gmail.com
+
+The Shiny app related to this project is public at https://marinachristofidis.shinyapps.io/au-aquaculture-infrastructure/
+The preprint related is public at https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7240588
 
 
 The Data analysis and visualization for this project were conducted in R
