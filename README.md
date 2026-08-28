@@ -1,6 +1,6 @@
 # Australias_Aquaculture
 This repository is related to the Manuscript under review with the title:
-"Mapping Australia’s aquaculture footprint: Combining Earth Observation and administrative data to map aquaculture at a national scale"
+"Mapping Australia’s aquaculture infrastructure: Combining Earth Observation and administrative data to map aquaculture at a national scale"
 
 Authors: Marina Christofidis, Simon Metcher, Alexandra White, Caitlin D. Kuempel
 
