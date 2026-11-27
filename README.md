@@ -17,6 +17,7 @@ Corresponding author: Marina Christofidis marina.christofidis@griffithuni.edu.au
 
 The Shiny app related to this project is public at https://marinachristofidis.shinyapps.io/au-aquaculture-infrastructure/
 The preprint related is public at https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7240588
+aquaculture infrastructure public version of datasets -  https://zenodo.org/records/24598992
 
 
 The Data analysis and visualization for this project were conducted in R
