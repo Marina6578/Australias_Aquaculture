@@ -20,7 +20,7 @@ The preprint related is public at https://papers.ssrn.com/sol3/papers.cfm?abstra
 aquaculture infrastructure public version of datasets -  https://zenodo.org/records/24598992
 
 
-The Data analysis and visualization for this project were conducted in R
+The Data analysis and visualization for this project were conducted in R and Javascript (in Google Earth Engine)
 ## Analysis Pipeline
 
 | # | Script | Description | Manuscript section | Output(s) |
